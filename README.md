@@ -7,55 +7,21 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-## About Laravel
+## About Project
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<img width="1919" height="864" alt="스크린샷 2026-01-31 230737" src="https://github.com/user-attachments/assets/42cfa914-a74d-460d-9e49-e048211a3d80" />
+<img width="1918" height="918" alt="스크린샷 2026-01-31 230745" src="https://github.com/user-attachments/assets/37fd0d5b-30a0-458e-980e-9fcbc20c9e3c" />
+<img width="1886" height="912" alt="스크린샷 2026-01-31 230852" src="https://github.com/user-attachments/assets/3e69e60d-2b36-4306-861a-2cb189d00938" />
+<img width="1892" height="910" alt="스크린샷 2026-01-31 230904" src="https://github.com/user-attachments/assets/70764b2e-84dd-4814-a40e-fd13aff37618" />
+<img width="1888" height="904" alt="스크린샷 2026-01-31 230942" src="https://github.com/user-attachments/assets/325844df-60e5-4587-a814-7aa06a11a77d" />
+<img width="1891" height="923" alt="스크린샷 2026-01-31 230957" src="https://github.com/user-attachments/assets/76ff61d2-62a8-4b6b-8c3e-3ae55c00e48f" />
+<img width="1893" height="926" alt="스크린샷 2026-01-31 231013" src="https://github.com/user-attachments/assets/e63fe89b-cb72-4252-ace8-659e340a09e8" />
+<img width="1896" height="923" alt="스크린샷 2026-01-31 231032" src="https://github.com/user-attachments/assets/cb582df6-0bb0-41ff-91e0-fc66afc0dc9e" />
+<img width="1895" height="922" alt="스크린샷 2026-01-31 231144" src="https://github.com/user-attachments/assets/7d7ae7fa-71ad-4064-be1c-670a36a6234f" />
+<img width="1894" height="924" alt="스크린샷 2026-01-31 231204" src="https://github.com/user-attachments/assets/12894c58-995f-40f0-bf0c-f787c1a9032d" />
+<img width="1895" height="925" alt="스크린샷 2026-01-31 231212" src="https://github.com/user-attachments/assets/51d31439-69ce-400e-9dd9-9ce7ad6420e6" />
+<img width="1901" height="925" alt="스크린샷 2026-01-31 232336" src="https://github.com/user-attachments/assets/639c764b-ef08-463e-b1e0-911231f4d6ee" />
+<img width="1894" height="923" alt="스크린샷 2026-01-31 232347" src="https://github.com/user-attachments/assets/cb2ec6fc-b4f8-48d2-857a-cc2db1c46c78" />
+<img width="1895" height="921" alt="스크린샷 2026-01-31 232431" src="https://github.com/user-attachments/assets/03453d09-5389-44ab-9198-9def4131da4f" />
+<img width="1892" height="925" alt="스크린샷 2026-01-31 232441" src="https://github.com/user-attachments/assets/37e436b8-0bbe-4be8-8f76-321a9a5cae2a" />
